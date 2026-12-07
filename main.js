@@ -26,12 +26,12 @@ const SITE = {
       meta: "2026 — Landscape",
       caption: "A season of cold winds along the coast.",
       images: [
-        "images/SET2/SET2_0.JPG",
-        "images/SET2/SET2_1.JPG",
-        "images/SET2/SET2_2.JPG",
-        "images/SET2/SET2_3.JPG",
-        "images/SET2/SET2_5.JPG",
-        "images/SET2/SET2_6.JPG",
+        "images/SET2/SET2_0.jpg",
+        "images/SET2/SET2_1.jpg",
+        "images/SET2/SET2_2.jpg",
+        "images/SET2/SET2_3.jpg",
+        "images/SET2/SET2_5.jpg",
+        "images/SET2/SET2_6.jpg",
       ],
     },
     {

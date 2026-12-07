@@ -121,7 +121,7 @@ SITE.projects.forEach((p) => {
     <div class="carousel reveal">
       <div class="track" tabindex="0" aria-label="${p.title} image carousel">
         ${p.images
-          .map((src, n) => `<figure class="slide"><img src="${src}" alt="${p.title} — image ${n + 1}" loading="${n < 2 ? "eager" : "lazy"}" draggable="false"></figure>`)
+          .map((src, n) => `<figure class="slide"><img src="${src}" alt="${p.title} — image ${n + 1}" draggable="false"></figure>`)
           .join("")}
       </div>
       <div class="controls">
@@ -146,14 +146,15 @@ function initCarousel(root) {
   let active = 0;
 
   function update() {
-    const center = track.scrollLeft + track.clientWidth * 0.35;
+    const pad0 = parseFloat(getComputedStyle(track).paddingLeft) || 0;
+    const maxScroll = track.scrollWidth - track.clientWidth;
     let best = 0, bestDist = Infinity;
     slides.forEach((s, n) => {
-      const d = Math.abs(s.offsetLeft + s.offsetWidth / 2 - center);
+      const d = Math.abs(s.offsetLeft - pad0 - track.scrollLeft);
       if (d < bestDist) { bestDist = d; best = n; }
     });
-    // at the very end, force last slide active
-    if (track.scrollLeft + track.clientWidth >= track.scrollWidth - 4) best = slides.length - 1;
+    // only treat "end of track" as the last slide when the track can truly scroll
+    if (maxScroll > 8 && track.scrollLeft >= maxScroll - 4) best = slides.length - 1;
     active = best;
     slides.forEach((s, n) => s.classList.toggle("active", n === active));
     count.textContent = `${pad(active + 1)} / ${pad(slides.length)}`;
@@ -172,7 +173,12 @@ function initCarousel(root) {
     if (e.key === "ArrowLeft") { e.preventDefault(); go(active - 1); }
   });
   track.addEventListener("scroll", () => requestAnimationFrame(update), { passive: true });
-  track.querySelectorAll("img").forEach((img) => img.addEventListener("load", update));
+  slides.forEach((s) => {
+    const img = $("img", s);
+    const done = () => { s.classList.add("loaded"); update(); };
+    if (img.complete && img.naturalWidth) done();
+    else { img.addEventListener("load", done); img.addEventListener("error", done); }
+  });
   window.addEventListener("resize", update);
 
   // Mouse drag

@@ -9,12 +9,12 @@ const SITE = {
   role: "Creative Technologist: Photographer & Visual Artist",
   tagline: "Quiet light, long shadows, small moments.",
   about:
-    "I'm a visual artist based in California, drawn to patient frames, natural light and the in-between moments most people walk past. Replace this with a few sentences about you.",
-  email: "hello@yourname.com",
+    "I'm a Creative Technologist based in California, drawn to patient frames, natural light and the in-between moments most people walk past.",
+  email: "jaybezryu@gmail.com",
   socials: [
-    { label: "Instagram", url: "https://instagram.com/yourhandle" },
-    { label: "GitHub", url: "https://github.com/yourusername" },
-    { label: "LinkedIn", url: "https://linkedin.com/in/yourhandle" },
+    { label: "Instagram", url: "https://instagram.com/ryusuperdump" },
+    { label: "GitHub", url: "https://github.com/RyuBon" },
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/ryu-bondoc-4a97a9274/" },
   ],
   // Hero background slideshow (2–5 wide images work best)
   hero: [
@@ -24,9 +24,9 @@ const SITE = {
   ],
   projects: [
     {
-      title: "Golden Hour",
+      title: "Hawk Hill",
       meta: "2026 — Landscape",
-      caption: "A season of evenings along the coast.",
+      caption: "A season of cold winds along the coast.",
       images: [
         "https://picsum.photos/seed/gh1/1200/1600",
         "https://picsum.photos/seed/gh2/1800/1200",
@@ -36,9 +36,9 @@ const SITE = {
       ],
     },
     {
-      title: "City Noir",
-      meta: "2025 — Street",
-      caption: "Neon, rain and strangers.",
+      title: "The Ever-Bustling Solvang",
+      meta: "2026 — Street",
+      caption: "The Danish Capital of America, in the flesh.",
       images: [
         "https://picsum.photos/seed/cn1/1800/1200",
         "https://picsum.photos/seed/cn2/1200/1600",
@@ -48,14 +48,17 @@ const SITE = {
       ],
     },
     {
-      title: "Still Life",
-      meta: "2025 — Studio",
-      caption: "Objects, held still.",
+      title: "Sun, Set, Philippines",
+      meta: "2026 - Street",
+      caption: "Glimpse of The Sub-Urban Philippines",
       images: [
-        "https://picsum.photos/seed/sl1/1200/1500",
-        "https://picsum.photos/seed/sl2/1200/1600",
-        "https://picsum.photos/seed/sl3/1800/1200",
-        "https://picsum.photos/seed/sl4/1200/1500",
+        "images\SET1\SET1_0.JPG",
+        "images\SET1\SET1_1.JPG",
+        "images\SET1\SET1_2.JPG",
+        "images\SET1\SET1_3.JPG",
+        "images\SET1\SET1_4.JPG",
+        "images\SET1\SET1_5.JPG",
+        "images\SET1\SET1_6.JPG",
       ],
     },
   ],

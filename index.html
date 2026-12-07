@@ -1,13 +1,62 @@
-<html>
-    <head>
-    <title>Ryu's Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    </head>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ryu Bondoc — Portfolio</title>
+  <meta name="description" content="Selected work by Ryu Bondoc.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="bar bar-top" aria-hidden="true"></div>
+  <div class="bar bar-bottom" aria-hidden="true"></div>
 
+  <header class="nav">
+    <a href="#top" class="nav-mark" id="navName">Ryu Bondoc</a>
+    <nav>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-    <body>
-        <h1>My Portfolio</h1>
-        <hr class="line">
+  <main id="top">
+    <section class="hero">
+      <div class="hero-bg" id="heroBg"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-copy">
+        <p class="eyebrow reveal" id="heroRole">Photographer &amp; Visual Artist</p>
+        <h1 class="reveal" id="heroName">Ryu Bondoc</h1>
+        <p class="hero-line reveal" id="heroLine">Quiet light, long shadows, small moments.</p>
+      </div>
+      <a href="#work" class="scroll-cue" aria-label="Scroll to work"><span></span></a>
+    </section>
 
-    </body>
+    <section id="work" class="work"></section>
+
+    <section id="about" class="about">
+      <div class="about-inner">
+        <p class="eyebrow reveal">About</p>
+        <p class="about-text reveal" id="aboutText"></p>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <p class="eyebrow reveal">Contact</p>
+      <a class="contact-mail reveal" id="contactMail" href="#"></a>
+      <ul class="socials reveal" id="socials"></ul>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span id="footName">Ryu Bondoc</span>
+    <span id="year"></span>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
 </html>

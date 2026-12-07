@@ -18,9 +18,7 @@ const SITE = {
   ],
   // Hero background slideshow (2–5 wide images work best)
   hero: [
-    "https://picsum.photos/seed/hero-a/2000/1200",
-    "https://picsum.photos/seed/hero-b/2000/1200",
-    "https://picsum.photos/seed/hero-c/2000/1200",
+    "images/SET2/SET2_1.JPG",
   ],
   projects: [
     {
@@ -28,11 +26,12 @@ const SITE = {
       meta: "2026 — Landscape",
       caption: "A season of cold winds along the coast.",
       images: [
-        "https://picsum.photos/seed/gh1/1200/1600",
-        "https://picsum.photos/seed/gh2/1800/1200",
-        "https://picsum.photos/seed/gh3/1200/1500",
-        "https://picsum.photos/seed/gh4/1800/1200",
-        "https://picsum.photos/seed/gh5/1200/1600",
+        "images/SET2/SET2_0.JPG",
+        "images/SET2/SET2_1.JPG",
+        "images/SET2/SET2_2.JPG",
+        "images/SET2/SET2_3.JPG",
+        "images/SET2/SET2_5.JPG",
+        "images/SET2/SET2_6.JPG",
       ],
     },
     {
@@ -40,11 +39,7 @@ const SITE = {
       meta: "2026 — Street",
       caption: "The Danish Capital of America, in the flesh.",
       images: [
-        "https://picsum.photos/seed/cn1/1800/1200",
-        "https://picsum.photos/seed/cn2/1200/1600",
-        "https://picsum.photos/seed/cn3/1800/1200",
-        "https://picsum.photos/seed/cn4/1200/1500",
-        "https://picsum.photos/seed/cn5/1800/1200",
+        
       ],
     },
     {

@@ -18,7 +18,9 @@ const SITE = {
   ],
   // Hero background slideshow (2–5 wide images work best)
   hero: [
-    "images/SET2/SET2_1.JPG",
+    "images/SET2/SET2_1.jpg",
+    "images/SET2/SET2_0.jpg",
+    "images/SET2/SET2_3.jpg",
   ],
   projects: [
     {
